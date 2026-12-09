@@ -1,2 +1,2 @@
-# Soccer-penalty-game
-Shoot the ball into the goal.
+#  Movie finder
+Find the movies you enjoy
