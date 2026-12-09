@@ -1,2 +1,2 @@
-#  Movie finder
-Find the movies you enjoy
+# Movie Night Planner
+Find your movies

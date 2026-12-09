@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sources and credits for Movie Night Planner.">
+  <title>Sources | Movie Night Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">M</span><span>Movie Night <strong>Planner</strong></span></a>
+      <span class="creator-credit">Created by Ilan Johnson</span>
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="genres.html">Genres</a></li>
+        <li><a href="movies.html">Movie Explorer</a></li><li><a href="quiz.html">Personality Quiz</a></li><li><a class="active" href="sources.html">Sources</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner"><div class="container"><p class="eyebrow">Transparency &amp; credits</p><h1>Sources &amp; Information</h1><p>References used to build this educational movie discovery website.</p></div></section>
+    <section class="section container sources-grid">
+      <article class="source-card">
+        <span class="source-number">01</span><h2>Movie Information</h2>
+        <p>Movie titles, release years, genres, descriptions, and the Top 10 IMDb ratings are stored locally in <code>script.js</code>. Additional information links lead to IMDb's search pages.</p>
+        <ul><li><a href="https://www.imdb.com/" target="_blank" rel="noopener noreferrer">IMDb — Internet Movie Database ↗</a></li><li><a href="https://www.imdb.com/search/title/" target="_blank" rel="noopener noreferrer">IMDb Title Search ↗</a></li><li><a href="https://datasets.imdbws.com/" target="_blank" rel="noopener noreferrer">IMDb Public Datasets ↗</a></li></ul>
+      </article>
+      <article class="source-card">
+        <span class="source-number">02</span><h2>Genre Images</h2>
+        <p>The website includes original local SVG placeholder artwork in the <code>images/</code> folder. These paths can be replaced with licensed photographs later:</p>
+        <ul><li><code>images/action.svg</code></li><li><code>images/adventure.svg</code></li><li><code>images/comedy.svg</code></li><li><code>images/scifi.svg</code></li><li><code>images/drama.svg</code></li><li><code>images/thriller.svg</code></li><li><code>images/horror.svg</code></li><li><code>images/animation.svg</code></li></ul>
+      </article>
+      <article class="source-card">
+        <span class="source-number">03</span><h2>Design Resources</h2>
+        <p>Typography is provided by Google Fonts. Interface icons use Unicode symbols and require no additional image assets.</p>
+        <ul><li><a href="https://fonts.google.com/" target="_blank" rel="noopener noreferrer">Google Fonts ↗</a></li><li><a href="https://jquery.com/" target="_blank" rel="noopener noreferrer">jQuery Project ↗</a></li></ul>
+      </article>
+      <article class="source-card disclaimer">
+        <span class="source-number">04</span><h2>Educational Use Disclaimer</h2>
+        <p>This website was created for a high school Software Technology project. It is not affiliated with IMDb, Netflix, Letterboxd, or any film studio. Movie names and trademarks belong to their respective owners. The project uses brief, original descriptions and links to external information sources.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">M</span><span>Movie Night <strong>Planner</strong></span></a><p>Discover. Explore. Enjoy.</p></div><div><h3>Explore</h3><ul><li><a href="genres.html">Genres</a></li><li><a href="movies.html">Movie Explorer</a></li><li><a href="quiz.html">Quiz</a></li></ul></div><div><h3>Information</h3><ul><li><a href="sources.html">Sources &amp; Credits</a></li><li><a href="#top">Back to top</a></li></ul></div></div>
+    <div class="container footer-bottom"><p>&copy; 2026 Movie Night Planner. Educational project.</p></div>
+  </footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

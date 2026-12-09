@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover movies by genre with Movie Night Planner.">
+  <title>Movie Night Planner | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Movie Night Planner home">
+        <span class="brand-mark">M</span>
+        <span>Movie Night <strong>Planner</strong></span>
+      </a>
+      <span class="creator-credit">Created by Ilan Johnson</span>
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="genres.html">Genres</a></li>
+        <li><a href="movies.html">Movie Explorer</a></li>
+        <li><a href="quiz.html">Personality Quiz</a></li>
+        <li><a href="sources.html">Sources</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Cinematic hero section -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <p class="eyebrow">Your next great movie starts here</p>
+        <h1>Movie Night <span>Planner</span></h1>
+        <p>Explore a curated collection of films by genre, discover something new, and find the perfect movie for your mood.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="movies.html">Explore Movies</a>
+          <a class="button button-ghost" href="quiz.html">Take the Quiz</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Find your flavor</p>
+          <h2>Featured Genres</h2>
+        </div>
+        <a class="text-link" href="genres.html">View all genres →</a>
+      </div>
+      <div class="featured-grid">
+        <a class="featured-card" href="movies.html?genre=Action">
+          <img src="images/action.svg" alt="Action genre artwork">
+          <div><span>Action</span><p>Big energy and unforgettable thrills.</p></div>
+        </a>
+        <a class="featured-card" href="movies.html?genre=Comedy">
+          <img src="images/comedy.svg" alt="Comedy genre artwork">
+          <div><span>Comedy</span><p>Laugh-out-loud stories for every mood.</p></div>
+        </a>
+        <a class="featured-card" href="movies.html?genre=Sci-Fi">
+          <img src="images/scifi.svg" alt="Science fiction genre artwork">
+          <div><span>Sci-Fi</span><p>Explore worlds beyond imagination.</p></div>
+        </a>
+        <a class="featured-card" href="movies.html?genre=Horror">
+          <img src="images/horror.svg" alt="Horror genre artwork">
+          <div><span>Horror</span><p>Turn down the lights and prepare to jump.</p></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="facts-section">
+      <div class="container facts-grid">
+        <div>
+          <p class="eyebrow">Movie Night by the numbers</p>
+          <h2>Quick Facts</h2>
+          <p>Everything you need to plan a memorable movie night, all in one place.</p>
+        </div>
+        <div class="fact"><strong>100+</strong><span>Movies to explore</span></div>
+        <div class="fact"><strong>8</strong><span>Popular genres</span></div>
+        <div class="fact"><strong>1</strong><span>Perfect night</span></div>
+      </div>
+    </section>
+
+    <!-- Featured movie is randomized from the local database when the page loads. -->
+    <section class="section container">
+      <div class="featured-movie">
+        <div class="featured-movie-copy">
+          <p class="eyebrow">🎬 Featured Movie of the Day</p>
+          <h2 id="featured-title">Interstellar <span>(2014)</span></h2>
+          <blockquote id="featured-description">"A team of explorers travels through a wormhole in space..."</blockquote>
+          <a id="featured-link" class="button button-primary" href="https://www.imdb.com/find/?q=Interstellar&amp;s=tt" target="_blank" rel="noopener noreferrer">View on IMDb</a>
+        </div>
+        <div class="featured-movie-badge" aria-hidden="true"><span>Tonight's</span><strong>Pick</strong></div>
+      </div>
+    </section>
+
+    <section class="section container top-ten-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">Highest-rated in our collection</p><h2>Top 10 Movies</h2></div>
+        <p class="ranking-note">Ranked by IMDb user rating</p>
+      </div>
+      <ol id="top-ten-list" class="top-ten-list"></ol>
+      <p class="ranking-source">Ratings use IMDb's public title ratings dataset snapshot and may change over time. Visit each IMDb listing for the latest score.</p>
+    </section>
+
+    <section class="section container split-section">
+      <div>
+        <p class="eyebrow">Plan smarter</p>
+        <h2>How It Works</h2>
+        <ol class="steps-list">
+          <li><span>1</span><div><strong>Choose a genre</strong><p>Browse the styles that match your mood.</p></div></li>
+          <li><span>2</span><div><strong>Search and compare</strong><p>Find a title and learn the basics instantly.</p></div></li>
+          <li><span>3</span><div><strong>Start your movie night</strong><p>Open IMDb for more details and press play.</p></div></li>
+        </ol>
+      </div>
+      <aside class="highlight-card">
+        <p class="eyebrow">Not sure what to pick?</p>
+        <h3>Let your personality choose.</h3>
+        <p>Answer a few quick questions and discover the genre that fits you best.</p>
+        <a class="button button-primary" href="quiz.html">Find My Genre</a>
+      </aside>
+    </section>
+
+    <!-- jQuery-powered FAQ accordion -->
+    <section class="section container">
+      <div class="section-heading">
+        <div><p class="eyebrow">Questions &amp; answers</p><h2>Frequently Asked Questions</h2></div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" type="button">How does the Movie Explorer work?<span>+</span></button>
+          <div class="faq-answer"><p>Use the search field to find a title or select a genre from the filter menu. Results update instantly without reloading.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Can I use this website on my phone?<span>+</span></button>
+          <div class="faq-answer"><p>Yes. The layout adapts for phones, tablets, laptops, and desktop screens.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Does the quiz guarantee a perfect movie?<span>+</span></button>
+          <div class="faq-answer"><p>It suggests a genre based on your answers. Use it as a fun starting point, then browse the matching movies.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">M</span><span>Movie Night <strong>Planner</strong></span></a><p>Discover. Explore. Enjoy.</p></div>
+      <div><h3>Explore</h3><ul><li><a href="genres.html">Genres</a></li><li><a href="movies.html">Movie Explorer</a></li><li><a href="quiz.html">Quiz</a></li></ul></div>
+      <div><h3>Information</h3><ul><li><a href="sources.html">Sources &amp; Credits</a></li><li><a href="#top">Back to top</a></li></ul></div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; 2026 Movie Night Planner. Educational project.</p></div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

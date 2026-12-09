@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse eight popular movie genres.">
+  <title>Genres | Movie Night Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">M</span><span>Movie Night <strong>Planner</strong></span></a>
+      <span class="creator-credit">Created by Ilan Johnson</span>
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a class="active" href="genres.html">Genres</a></li>
+        <li><a href="movies.html">Movie Explorer</a></li><li><a href="quiz.html">Personality Quiz</a></li><li><a href="sources.html">Sources</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container"><p class="eyebrow">Choose your mood</p><h1>Explore Genres</h1><p>From high-speed adventures to quiet dramas, find a category that fits tonight's energy.</p></div>
+    </section>
+
+    <section class="section container">
+      <div class="genre-grid">
+        <a class="genre-card" href="movies.html?genre=Action"><img src="images/action.svg" alt="Action genre artwork"><div><span class="genre-number">01</span><h2>Action</h2><p>Explosive battles, daring heroes, and nonstop momentum.</p><strong>Explore Action →</strong></div></a>
+        <a class="genre-card" href="movies.html?genre=Adventure"><img src="images/adventure.svg" alt="Adventure genre artwork"><div><span class="genre-number">02</span><h2>Adventure</h2><p>Epic journeys through dangerous and exciting new worlds.</p><strong>Explore Adventure →</strong></div></a>
+        <a class="genre-card" href="movies.html?genre=Comedy"><img src="images/comedy.svg" alt="Comedy genre artwork"><div><span class="genre-number">03</span><h2>Comedy</h2><p>Feel-good humor, clever dialogue, and memorable characters.</p><strong>Explore Comedy →</strong></div></a>
+        <a class="genre-card" href="movies.html?genre=Sci-Fi"><img src="images/scifi.svg" alt="Science fiction genre artwork"><div><span class="genre-number">04</span><h2>Sci-Fi</h2><p>Future technology, space travel, and imaginative ideas.</p><strong>Explore Sci-Fi →</strong></div></a>
+        <a class="genre-card" href="movies.html?genre=Drama"><img src="images/drama.svg" alt="Drama genre artwork"><div><span class="genre-number">05</span><h2>Drama</h2><p>Powerful performances and deeply human stories.</p><strong>Explore Drama →</strong></div></a>
+        <a class="genre-card" href="movies.html?genre=Thriller"><img src="images/thriller.svg" alt="Thriller genre artwork"><div><span class="genre-number">06</span><h2>Thriller</h2><p>Suspense, mystery, and tension that keeps you guessing.</p><strong>Explore Thriller →</strong></div></a>
+        <a class="genre-card" href="movies.html?genre=Horror"><img src="images/horror.svg" alt="Horror genre artwork"><div><span class="genre-number">07</span><h2>Horror</h2><p>Dark atmospheres, scares, and unforgettable monsters.</p><strong>Explore Horror →</strong></div></a>
+        <a class="genre-card" href="movies.html?genre=Animation"><img src="images/animation.svg" alt="Animation genre artwork"><div><span class="genre-number">08</span><h2>Animation</h2><p>Creative worlds and stories for every age group.</p><strong>Explore Animation →</strong></div></a>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-heading"><div><p class="eyebrow">At a glance</p><h2>Genre Comparison</h2></div></div>
+      <div class="table-wrap">
+        <table>
+          <caption>Typical genre characteristics and popular examples</caption>
+          <thead><tr><th scope="col">Genre</th><th scope="col">Typical Runtime</th><th scope="col">Popular Example</th><th scope="col">Audience Rating</th></tr></thead>
+          <tbody>
+            <tr><td>Action</td><td>100–140 min</td><td>Mad Max: Fury Road</td><td>High-energy</td></tr>
+            <tr><td>Adventure</td><td>110–150 min</td><td>The Lord of the Rings</td><td>All ages</td></tr>
+            <tr><td>Comedy</td><td>90–120 min</td><td>Groundhog Day</td><td>Lighthearted</td></tr>
+            <tr><td>Sci-Fi</td><td>110–160 min</td><td>Interstellar</td><td>Thought-provoking</td></tr>
+            <tr><td>Drama</td><td>100–180 min</td><td>The Shawshank Redemption</td><td>Emotional</td></tr>
+            <tr><td>Thriller</td><td>100–140 min</td><td>Se7en</td><td>Suspenseful</td></tr>
+            <tr><td>Horror</td><td>90–120 min</td><td>The Exorcist</td><td>Intense</td></tr>
+            <tr><td>Animation</td><td>80–120 min</td><td>Spider-Man: Into the Spider-Verse</td><td>Family-friendly</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">M</span><span>Movie Night <strong>Planner</strong></span></a><p>Discover. Explore. Enjoy.</p></div><div><h3>Explore</h3><ul><li><a href="genres.html">Genres</a></li><li><a href="movies.html">Movie Explorer</a></li><li><a href="quiz.html">Quiz</a></li></ul></div><div><h3>Information</h3><ul><li><a href="sources.html">Sources &amp; Credits</a></li><li><a href="#top">Back to top</a></li></ul></div></div>
+    <div class="container footer-bottom"><p>&copy; 2026 Movie Night Planner. Educational project.</p></div>
+  </footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

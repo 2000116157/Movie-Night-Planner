@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Search and filter a local database of 100+ movies.">
+  <title>Movie Explorer | Movie Night Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">M</span><span>Movie Night <strong>Planner</strong></span></a>
+      <span class="creator-credit">Created by Ilan Johnson</span>
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="genres.html">Genres</a></li>
+        <li><a class="active" href="movies.html">Movie Explorer</a></li><li><a href="quiz.html">Personality Quiz</a></li><li><a href="sources.html">Sources</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner explorer-banner">
+      <div class="container"><p class="eyebrow">The full collection</p><h1>Movie Explorer</h1><p>Search by title or filter by genre to discover your next watch.</p></div>
+    </section>
+
+    <section class="explorer-section container">
+      <div class="search-panel">
+        <label for="movie-search">Search movies</label>
+        <div class="search-row">
+          <div class="search-input-wrap"><span>⌕</span><input id="movie-search" type="search" placeholder="Try 'Batman'..." autocomplete="off"></div>
+          <label class="sr-only" for="genre-filter">Filter by genre</label>
+          <select id="genre-filter">
+            <option value="All">All genres</option>
+            <option>Action</option><option>Adventure</option><option>Comedy</option><option>Sci-Fi</option>
+            <option>Drama</option><option>Thriller</option><option>Horror</option><option>Animation</option>
+          </select>
+          <button id="clear-filter" class="button button-secondary" type="button">Clear</button>
+        </div>
+        <p id="result-count" aria-live="polite"></p>
+      </div>
+
+      <div class="random-picker">
+        <div><p class="eyebrow">Can't Decide?</p><h2>Let chance choose your movie.</h2></div>
+        <button id="random-movie" class="button button-primary" type="button">🎲 Pick a Random Movie</button>
+        <p id="random-status" aria-live="polite"></p>
+      </div>
+
+      <div id="movie-results" class="movie-grid" aria-live="polite"></div>
+      <div id="no-results" class="empty-state" hidden><h2>No movies found</h2><p>Try a different title or choose another genre.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">M</span><span>Movie Night <strong>Planner</strong></span></a><p>Discover. Explore. Enjoy.</p></div><div><h3>Explore</h3><ul><li><a href="genres.html">Genres</a></li><li><a href="movies.html">Movie Explorer</a></li><li><a href="quiz.html">Quiz</a></li></ul></div><div><h3>Information</h3><ul><li><a href="sources.html">Sources &amp; Credits</a></li><li><a href="#top">Back to top</a></li></ul></div></div>
+    <div class="container footer-bottom"><p>&copy; 2026 Movie Night Planner. Educational project.</p></div>
+  </footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

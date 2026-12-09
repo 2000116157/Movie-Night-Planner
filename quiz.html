@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Take a personality quiz to discover your movie genre.">
+  <title>Personality Quiz | Movie Night Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">M</span><span>Movie Night <strong>Planner</strong></span></a>
+      <span class="creator-credit">Created by Ilan Johnson</span>
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="genres.html">Genres</a></li>
+        <li><a href="movies.html">Movie Explorer</a></li><li><a class="active" href="quiz.html">Personality Quiz</a></li><li><a href="sources.html">Sources</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner quiz-banner">
+      <div class="container"><p class="eyebrow">A fun personality test</p><h1>What Movie Genre Fits You?</h1><p>Choose the answer that feels most like you. Your perfect genre is waiting.</p></div>
+    </section>
+
+    <section class="section container quiz-container">
+      <form id="genre-quiz">
+        <div class="quiz-progress"><span id="progress-label">Question 1 of 5</span><div><i id="progress-bar"></i></div></div>
+        <fieldset class="quiz-question active" data-question="1">
+          <legend><span>1</span> Your ideal weekend begins with...</legend>
+          <label><input type="radio" name="q1" value="Adventure" required><span>Exploring somewhere completely new</span></label>
+          <label><input type="radio" name="q1" value="Comedy"><span>Hanging out and laughing with friends</span></label>
+          <label><input type="radio" name="q1" value="Drama"><span>A meaningful conversation or project</span></label>
+          <label><input type="radio" name="q1" value="Sci-Fi"><span>Learning about technology or the future</span></label>
+        </fieldset>
+        <fieldset class="quiz-question" data-question="2">
+          <legend><span>2</span> Which quality describes you best?</legend>
+          <label><input type="radio" name="q2" value="Action" required><span>Bold and always ready for a challenge</span></label>
+          <label><input type="radio" name="q2" value="Horror"><span>Curious about the mysterious and unusual</span></label>
+          <label><input type="radio" name="q2" value="Drama"><span>Thoughtful and empathetic</span></label>
+          <label><input type="radio" name="q2" value="Comedy"><span>Playful and optimistic</span></label>
+        </fieldset>
+        <fieldset class="quiz-question" data-question="3">
+          <legend><span>3</span> Pick a dream destination.</legend>
+          <label><input type="radio" name="q3" value="Sci-Fi" required><span>A futuristic colony on Mars</span></label>
+          <label><input type="radio" name="q3" value="Adventure"><span>A hidden temple in a tropical jungle</span></label>
+          <label><input type="radio" name="q3" value="Horror"><span>A haunted mansion at midnight</span></label>
+          <label><input type="radio" name="q3" value="Action"><span>A high-speed race around the world</span></label>
+        </fieldset>
+        <fieldset class="quiz-question" data-question="4">
+          <legend><span>4</span> What should a great story make you feel?</legend>
+          <label><input type="radio" name="q4" value="Comedy" required><span>Happy and energized</span></label>
+          <label><input type="radio" name="q4" value="Drama"><span>Moved and reflective</span></label>
+          <label><input type="radio" name="q4" value="Action"><span>Excited and inspired</span></label>
+          <label><input type="radio" name="q4" value="Sci-Fi"><span>Amazed by new possibilities</span></label>
+        </fieldset>
+        <fieldset class="quiz-question" data-question="5">
+          <legend><span>5</span> Your friends usually come to you for...</legend>
+          <label><input type="radio" name="q5" value="Adventure" required><span>Ideas for a spontaneous adventure</span></label>
+          <label><input type="radio" name="q5" value="Horror"><span>A good spooky story</span></label>
+          <label><input type="radio" name="q5" value="Drama"><span>Honest advice and support</span></label>
+          <label><input type="radio" name="q5" value="Comedy"><span>A reason to laugh</span></label>
+        </fieldset>
+        <div class="quiz-controls">
+          <button id="quiz-prev" class="button button-secondary" type="button" disabled>Previous</button>
+          <button id="quiz-next" class="button button-primary" type="button">Next Question</button>
+          <button id="quiz-submit" class="button button-primary" type="submit" hidden>See My Genre</button>
+        </div>
+      </form>
+
+      <div id="quiz-result" class="quiz-result" hidden>
+        <p class="eyebrow">Your movie personality is...</p>
+        <h2 id="result-title"></h2>
+        <p id="result-description"></p>
+        <div class="hero-actions"><a id="result-link" class="button button-primary" href="movies.html">Explore My Genre</a><button id="quiz-restart" class="button button-secondary" type="button">Retake Quiz</button></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">M</span><span>Movie Night <strong>Planner</strong></span></a><p>Discover. Explore. Enjoy.</p></div><div><h3>Explore</h3><ul><li><a href="genres.html">Genres</a></li><li><a href="movies.html">Movie Explorer</a></li><li><a href="quiz.html">Quiz</a></li></ul></div><div><h3>Information</h3><ul><li><a href="sources.html">Sources &amp; Credits</a></li><li><a href="#top">Back to top</a></li></ul></div></div>
+    <div class="container footer-bottom"><p>&copy; 2026 Movie Night Planner. Educational project.</p></div>
+  </footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
